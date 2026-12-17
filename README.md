@@ -240,7 +240,7 @@ teaser: /assets/psd/figures/psd_paradigm.png
 <h2>From simulation to real-life applications</h2>
 
 <figure>
-  <img src="{{ fig }}applications.jpg" alt="Applications">
+  <img src="{{ fig }}applications.png" alt="Applications">
   <figcaption><b>Results from real robots and simulations, and their real-life applications.</b> PSD capabilities carry over to service robotics, underwater exploration, car manufacturing, and vertical farming.</figcaption>
 </figure>
 
